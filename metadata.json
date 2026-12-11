@@ -1,0 +1,6 @@
+{
+  "name": "Qabxii Barataa",
+  "description": "Sirna qabxii barattootaa ofumaan herregu, maqaa copy-paste fudhatu, 9 fi 9 gadi / 10 fi 10 ol / 15 fi 15 ol addaan baasee Excel hojjetu, chatti fi komii qabu.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
